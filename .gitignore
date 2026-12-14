@@ -1,0 +1,19 @@
+# Claude Code
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node (if used for build tooling)
+node_modules/
+
+# Composer
+vendor/
+composer.lock

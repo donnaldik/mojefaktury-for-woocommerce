@@ -1,0 +1,9 @@
+.distignore
+.git
+.gitignore
+CLAUDE.md
+composer.json
+phpcs.xml.dist
+.github
+README.md
+vendor

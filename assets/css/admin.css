@@ -1,0 +1,393 @@
+/**
+ * MojeFaktury.sk WooCommerce Admin Styles
+ * All selectors scoped under .mojefowo-settings-wrap for specificity over WP admin
+ */
+
+/* ===== Settings page wrapper ===== */
+.mojefowo-settings-wrap {
+    max-width: 780px;
+    margin: 20px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Header */
+.mojefowo-settings-wrap .mojefowo-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.mojefowo-settings-wrap .mojefowo-logo {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+.mojefowo-settings-wrap .mojefowo-header-text h1 {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 22px !important;
+    font-weight: 600 !important;
+    color: #1e1b4b !important;
+    line-height: 1.3;
+}
+
+.mojefowo-settings-wrap .mojefowo-header-text p {
+    margin: 2px 0 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* Cards */
+.mojefowo-settings-wrap .mojefowo-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.mojefowo-settings-wrap .mojefowo-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    border-bottom: 1px solid #f3f4f6;
+    background: #fafafa;
+}
+
+.mojefowo-settings-wrap .mojefowo-card-header h2 {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #111827 !important;
+    line-height: 1.4;
+}
+
+.mojefowo-settings-wrap .mojefowo-card-body {
+    padding: 20px;
+}
+
+/* Status badge */
+.mojefowo-settings-wrap .mojefowo-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.mojefowo-settings-wrap .mojefowo-badge-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.mojefowo-settings-wrap .mojefowo-badge-inactive {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+.mojefowo-settings-wrap .mojefowo-badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.mojefowo-settings-wrap .mojefowo-badge-success .mojefowo-badge-dot { background: #16a34a; }
+.mojefowo-settings-wrap .mojefowo-badge-inactive .mojefowo-badge-dot { background: #9ca3af; }
+
+/* Connection info grid */
+.mojefowo-settings-wrap .mojefowo-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.mojefowo-settings-wrap .mojefowo-info-label {
+    font-size: 11px;
+    color: #6b7280;
+    margin-bottom: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+}
+
+.mojefowo-settings-wrap .mojefowo-info-value {
+    font-size: 14px;
+    color: #111827;
+    font-weight: 500;
+}
+
+/* Status rules table */
+.mojefowo-settings-wrap .mojefowo-rules-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+}
+
+.mojefowo-settings-wrap .mojefowo-rules-table th {
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 8px 0;
+    border-bottom: 1px solid #e5e7eb;
+    background: none;
+}
+
+.mojefowo-settings-wrap .mojefowo-rules-table td {
+    padding: 10px 0;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 14px;
+    color: #374151;
+    background: none;
+}
+
+.mojefowo-settings-wrap .mojefowo-rules-table tr:last-child td {
+    border-bottom: none;
+}
+
+.mojefowo-settings-wrap .mojefowo-rules-table select {
+    width: 100%;
+    max-width: 220px;
+    padding: 7px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #374151;
+    background: #fff;
+    cursor: pointer;
+    transition: border-color 0.15s;
+    line-height: 1.4;
+    -webkit-appearance: auto;
+}
+
+.mojefowo-settings-wrap .mojefowo-rules-table select:focus {
+    outline: none;
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.15);
+}
+
+/* Form fields */
+.mojefowo-settings-wrap .mojefowo-field-group {
+    margin-bottom: 16px;
+}
+
+.mojefowo-settings-wrap .mojefowo-field-group:last-child {
+    margin-bottom: 0;
+}
+
+.mojefowo-settings-wrap .mojefowo-field-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.mojefowo-settings-wrap .mojefowo-field-group input[type="password"],
+.mojefowo-settings-wrap .mojefowo-field-group input[type="text"] {
+    width: 100%;
+    max-width: 500px;
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.15s;
+    line-height: 1.4;
+    box-shadow: none;
+}
+
+.mojefowo-settings-wrap .mojefowo-field-group input:focus {
+    outline: none;
+    border-color: #7c3aed;
+    box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.15);
+}
+
+.mojefowo-settings-wrap .mojefowo-field-help {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 6px;
+}
+
+.mojefowo-settings-wrap .mojefowo-field-help a {
+    color: #7c3aed;
+    text-decoration: none;
+}
+
+.mojefowo-settings-wrap .mojefowo-field-help a:hover {
+    text-decoration: underline;
+}
+
+/* Checkboxes */
+.mojefowo-settings-wrap .mojefowo-checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #374151;
+}
+
+.mojefowo-settings-wrap .mojefowo-checkbox-label input[type="checkbox"] {
+    margin-top: 3px;
+    accent-color: #7c3aed;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.mojefowo-settings-wrap .mojefowo-checkbox-text {
+    line-height: 1.5;
+}
+
+.mojefowo-settings-wrap .mojefowo-checkbox-desc {
+    display: block;
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 2px;
+}
+
+/* Buttons */
+.mojefowo-settings-wrap .mojefowo-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+    border: none;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.mojefowo-settings-wrap .mojefowo-btn-primary {
+    background: #7c3aed;
+    color: #fff;
+}
+
+.mojefowo-settings-wrap .mojefowo-btn-primary:hover {
+    background: #6d28d9;
+    color: #fff;
+}
+
+.mojefowo-settings-wrap .mojefowo-btn-primary:disabled {
+    background: #a78bfa;
+    cursor: not-allowed;
+}
+
+.mojefowo-settings-wrap .mojefowo-btn-secondary {
+    background: #fff;
+    color: #374151;
+    border: 1px solid #d1d5db;
+}
+
+.mojefowo-settings-wrap .mojefowo-btn-secondary:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+    color: #374151;
+}
+
+/* Actions row */
+.mojefowo-settings-wrap .mojefowo-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 4px;
+}
+
+/* Test result */
+.mojefowo-settings-wrap .mojefowo-test-result {
+    font-size: 13px;
+    padding: 4px 0;
+}
+
+.mojefowo-settings-wrap .mojefowo-test-result.success {
+    color: #16a34a;
+    font-weight: 500;
+}
+
+.mojefowo-settings-wrap .mojefowo-test-result.error {
+    color: #dc2626;
+    font-weight: 500;
+}
+
+/* Footer link */
+.mojefowo-settings-wrap .mojefowo-footer-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 16px;
+    background: #faf5ff;
+    border-top: 1px solid #ede9fe;
+    font-size: 13px;
+    color: #7c3aed;
+    text-decoration: none;
+    transition: background 0.15s;
+    font-weight: 500;
+}
+
+.mojefowo-settings-wrap .mojefowo-footer-link:hover {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+/* Save notice */
+.mojefowo-settings-wrap .mojefowo-save-notice {
+    display: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 0 16px;
+}
+
+.mojefowo-settings-wrap .mojefowo-save-notice.success {
+    display: block;
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.mojefowo-settings-wrap .mojefowo-save-notice.error {
+    display: block;
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* ===== Order meta box (unchanged) ===== */
+.mojefowo-meta-box .button {
+    margin-right: 4px;
+    margin-bottom: 4px;
+}
+
+.mojefowo-company-field {
+    display: none;
+}
+
+.mojefowo-invoice-link {
+    margin-top: 16px;
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: 4px;
+}
+
+.mojefowo-invoice-link .button {
+    margin-left: 8px;
+}
